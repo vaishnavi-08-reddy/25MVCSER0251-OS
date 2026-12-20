@@ -1,0 +1,28 @@
+Process Management Commands
+Command	Description	Syntax	Example
+ps	Displays active processes.	ps [options]	ps -ef
+top	Monitors processes, CPU and memory usage in real time.	top [options]	top
+kill	Sends a signal to terminate or control a process.	kill PID	kill 2500
+jobs	Displays running and suspended jobs in the current shell.	jobs [options]	jobs -l
+bg	Resumes a suspended job in the background.	bg %job_id	bg %1
+fg	Brings a job to the foreground.	fg %job_id	fg %1
+
+A. ps – Display Processes
+ps
+ps -e
+ps -ef
+ps aux
+
+•	ps: Displays current terminal processes.
+•	ps -e: Displays all processes.
+•	ps -ef: Displays detailed process information.
+•	ps aux: Displays processes with CPU and memory usage.
+
+B. top – Monitor Processes
+
+Key	Purpose
+q	Exit
+P	Sort by CPU usage
+M	Sort by memory usage
+k	Send a signal to a process
+
