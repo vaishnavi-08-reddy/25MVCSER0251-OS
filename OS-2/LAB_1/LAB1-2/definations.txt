@@ -1,0 +1,82 @@
+1. date – Display Date and Time
+Description: The date command displays the current system date and time in different formats.
+2. cal – Display Calendar
+Description: The cal command displays the calendar of the current month, a specified month or an entire year.
+cal	Displays the current month's calendar.
+cal 11 2026	Displays November 2026 calendar.
+cal 2026	Displays the complete 2026 calendar.
+cal -3	Displays previous, current and next months.
+cal -y	Displays the current year's calendar.
+
+3. who – Display Logged-in Users Description: The who command displays information about currently logged-in users, including username, terminal name and login time.
+Command	Description
+who	Displays logged-in users.
+who -H	Displays output with column headings.
+who -q	Displays usernames and total user count.
+who -b	Displays the last system boot time, if recorded.
+4. whoami – Display Current Username
+Description: The whoami command displays the username of the current effective user.
+5. echo – Display Text
+Description: The echo command is used to display text, messages and variable values on the terminal.
+Command	Description
+echo "Hello Students"	Displays a message.
+echo -e "Hello\nStudents"	Displays text on separate lines.
+echo -e "Name\tBranch"	Inserts a horizontal tab.
+echo $HOME	Displays the home directory path.
+echo $USER	Displays the username variable.
+echo -n "Hello"	Displays text without a trailing newline.
+echo $SHELL	Displays the configured login shell.
+
+6. clear – Clear Terminal Screen
+Description: The clear command clears the terminal screen without deleting files or command history.
+7. history – Display Command History
+Description: The history command displays the list of previously executed commands along with their command numbers
+Command	Description
+history	Displays command history.
+history 5	Displays the last 5 commands.
+history 10	Displays the last 10 commands.
+!!	Re-executes the previous command.
+!5	Re-executes command number 5.
+
+8. wc – Word Count
+Description: The wc command counts the number of lines, words, characters and bytes present in a file.
+Command	Description	Output
+wc file1.txt	Displays lines, words and bytes.	3 9 63 file1.txt
+wc -l file1.txt	Counts newline characters.	3 file1.txt
+wc -w file1.txt	Counts words.	9 file1.txt
+wc -c file1.txt	Counts bytes.	63 file1.txt
+wc -m file1.txt	Counts characters.	63 file1.txt
+wc -L file1.txt	Displays maximum line width.	23 file1.txt
+
+9. sort – Sort File Contents
+Description: The sort command arranges the lines of a file in alphabetical, numerical or reverse order.
+Command	Description
+sort fruits.txt	Sorts lines in ascending order.
+sort -r fruits.txt	Sorts lines in descending order.
+sort -u fruits.txt	Sorts and removes duplicate lines from output.
+sort -f fruits.txt	Ignores uppercase and lowercase differences.
+sort -n numbers.txt	Sorts numbers in ascending order.
+sort -nr numbers.txt	Sorts numbers in descending order.
+
+10.grep – Search for a Pattern
+Description: The grep command stands for Global Regular Expression Print. It searches for a specified pattern in a file and displays the matching lines.
+Command	Description
+grep "CSE" students.txt	Displays lines containing CSE.
+grep -i "cse" students.txt	Performs case-insensitive searching.
+grep -n "CSE" students.txt	Displays matching lines with line numbers.
+grep -c "CSE" students.txt	Counts matching lines.
+grep -v "CSE" students.txt	Displays non-matching lines.
+grep -w "CSE" students.txt	Searches for complete words.
+grep -o "CSE" students.txt	Displays only the matched text.
+
+11. find – Search Files and Directories
+Description: The find command searches for files and directories based on their name, type, size and other conditions.
+Command	Description
+find . -name "file1.txt"	Searches for a specific file.
+find . -name "*.txt"	Searches for all names ending with .txt.
+find . -type f	Searches for regular files.
+find . -type d	Searches for directories.
+find . -iname "FILE1.TXT"	Searches without case sensitivity.
+find ~ -name "*.txt"	Searches for text files in the home directory.
+find . -type f -size +1M	Searches for files larger than 1 MB (1 MiB).
+find . -type f -empty	Searches for empty files.
